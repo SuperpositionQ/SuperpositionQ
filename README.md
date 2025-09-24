@@ -6,19 +6,19 @@ Project Manager
 
 👋 About Me
 
-  I am Muhammad Ali, a results-driven Project Manager, Software Architect, Senior Software Developer, and Data Scientist with extensive experience in end-to-end software development, system architecture, and project/program delivery across multiple industries. Over the years, I have successfully designed, developed, and managed projects in healthcare, education, and real estate sectors, ensuring that solutions are scalable, secure, and sustainable while being delivered on time and within budget.
-  
-  My career blends strong technical expertise with proven project management practices. I excel at bridging the gap between business needs and technology solutions, enabling organizations to achieve their goals through strategic architecture, agile execution, and continuous innovation.
+I am Muhammad Ali, a results-driven Project Manager, Software Architect, Senior Software Developer, and Data Scientist with extensive experience in end-to-end software development, system architecture, and project/program delivery across multiple industries. Over the years, I have successfully designed, developed, and managed projects in healthcare, education, and real estate sectors, ensuring that solutions are scalable, secure, and sustainable while being delivered on time and within budget.
+
+My career blends strong technical expertise with proven project management practices. I excel at bridging the gap between business needs and technology solutions, enabling organizations to achieve their goals through strategic architecture, agile execution, and continuous innovation.
 
 🏗️ Core Expertise
 
-  Software Architecture & System Design
-  
-  Designing scalable monolithic and microservices-based architectures
-  
-  API-driven solutions and system integrations
-  
-  Cloud-native deployments and containerized infrastructure
+Software Architecture & System Design
+
+Designing scalable monolithic and microservices-based architectures
+
+API-driven solutions and system integrations
+
+Cloud-native deployments and containerized infrastructure
 
 Full-Stack Development
 
@@ -48,11 +48,11 @@ Data visualization and reporting for real estate insights
 
 🏥 Health Sector
 
-  Architected and deployed patient management systems, appointment scheduling, and electronic health record (EHR) solutions.
-  
-  Designed analytics dashboards for tracking health outcomes, resource allocation, and performance KPIs.
-  
-  Led teams to deliver projects that improved operational efficiency and patient care while complying with data security regulations.
+Architected and deployed patient management systems, appointment scheduling, and electronic health record (EHR) solutions.
+
+Designed analytics dashboards for tracking health outcomes, resource allocation, and performance KPIs.
+
+Led teams to deliver projects that improved operational efficiency and patient care while complying with data security regulations.
 
 🎓 Education Sector
 
@@ -116,7 +116,7 @@ Exploring AI/ML-driven solutions for healthcare and real estate decision-making
 
 ### Socials
 
-<p align="left"> <a href="https://www.github.com/SuperpositionQ" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.gitlab.com/SuperpositionQ" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gitlab.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gitlab.svg" width="32" height="32" alt="GitLab" title="GitLab" /> </picture> </a> <a href="https://www.linkedin.com/in/muhammad-ali-qubit" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
+<p align="left"> <a href="https://www.github.com/SuperpositionQ" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/muhammad-ali-qubit" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
 <a href="https://www.github.com/SuperpositionQ" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/github/followers/SuperpositionQ?logo=github&style=for-the-badge&color=10b981&labelColor=27272a" /></a>
 ### Badges
