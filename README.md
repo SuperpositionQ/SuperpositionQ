@@ -121,20 +121,4 @@ Exploring AI/ML-driven solutions for healthcare and real estate decision-making
 src="https://img.shields.io/github/followers/SuperpositionQ?logo=github&style=for-the-badge&color=10b981&labelColor=27272a" /></a>
 ### Badges
 
-## 📊 My GitHub Stats
-
-<a href="http://www.github.com/SuperpositionQ">
-  <img src="https://github-readme-stats.vercel.app/api?username=SuperpositionQ&show_icons=true&count_private=true&include_all_commits=true&title_color=ffffff&text_color=ffffff&icon_color=10b981&bg_color=27272a&hide_border=true" alt="GitHub Stats" />
-</a>
-
-<a href="http://www.github.com/SuperpositionQ">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SuperpositionQ&stroke=ffffff&background=27272a&ring=10b981&fire=10b981&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" />
-</a>
-
-<a href="https://github.com/SuperpositionQ">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuperpositionQ&langs_count=8&layout=compact&title_color=ffffff&text_color=ffffff&icon_color=10b981&bg_color=27272a&hide_border=true&locale=en" alt="Top Languages" />
-</a>
-
-<b>Top Repositories</b>
-
-<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
+<b>My GitHub Stats</b> <a href="http://www.github.com/SuperpositionQ"><img src="https://github-readme-stats.vercel.app/api?username=SuperpositionQ&show_icons=true&hide=&count_private=true&title_color=ffffff&text_color=ffffff&icon_color=10b981&bg_color=27272a&hide_border=true&show_icons=true" alt="SuperpositionQ's GitHub stats" /></a> <a href="http://www.github.com/SuperpositionQ"><img src="https://github-readme-streak-stats.herokuapp.com/?user=SuperpositionQ&stroke=ffffff&background=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a> <a href="https://github.com/SuperpositionQ" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuperpositionQ&langs_count=10&title_color=ffffff&text_color=ffffff&icon_color=10b981&bg_color=27272a&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a> <b>Top Repositories</b> <div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
